@@ -47,7 +47,7 @@ Why hire a former pianist for low-level software engineering?
 *Initiatives and custom projects built outside the 42 curriculum.*
 
 - 🐍 **[minisnake](https://github.com/sys-harmony/minisnake):** Engineered a networked terminal-based Snake game. Built the core client loop in pure C, communicating via HTTP over TCP sockets with a custom Go backend (AI-assisted, fully understood and maintained). The server implements per-session **goroutine** concurrency, rate limiting, and authoritative state synchronization.
-- 🧚 **[libft-fairy](https://github.com/sys-harmony/libft-fairy):** Developed a custom unit testing and memory leak detection framework in C and Shell to rigorously test the 42 `libft` library. Built to ensure absolute memory safety and functionality for both mandatory and bonus requirements.
+- 🧚 **[libft-fairy](https://github.com/sys-harmony/libft-fairy)**, **[printf-fairy](https://github.com/sys-harmony/printf-fairy)** and **[gnl-fairy](https://github.com/sys-harmony/gnl-fairy):** Developed a trio of custom unit testing and memory leak detection frameworks in C and Shell for the first three projects of the 42 core curriculum: `libft`, `ft_printf` and `get_next_line`. Built to ensure absolute memory safety and functionality, covering both mandatory and bonus requirements.
 
 ---
 
