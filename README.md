@@ -77,4 +77,4 @@ Why hire a former pianist for low-level software engineering?
 - Looking for a **6-month internship or an Alternance (Work-study program)** as a **Backend/Systems Engineer or Low-Level Software Engineer** — C/C++, and whatever the stack requires.
 
 📫 **Let's connect:**
-* Email: mail [at] gregorydosch [dot] com
+* Email: sys-harmony [dot] dev [at] outlook [dot] com
